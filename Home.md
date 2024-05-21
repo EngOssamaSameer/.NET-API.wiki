@@ -1,6 +1,6 @@
 # There Controller 
 ## Course 
-> ### End Points
+### End Points
 > GET all Courses
 > GET Course by id
 > POST new course
