@@ -1,5 +1,5 @@
 # There Controller 
-## Course 
+# Course 
 > ## End Points
 > > ###  GET all Courses
 > > ###  GET Course by id
@@ -7,6 +7,19 @@
 > > ###  PUT course
 > > ###  DELETE course
 
+# Lesson
+> ## End Points
+> > ###  GET all Lesson
+> > ###  GET Lesson by id
+> > ###  POST new Lesson
+> > ###  PUT Lesson
+> > ###  DELETE Lesson
 
-## Lesson
-## StudentInfo
+# StudentInfo
+> ## End Points
+> > ###  GET all registered course
+> > ###  GET History 
+> > ###  POST register new course
+
+
+
